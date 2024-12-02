@@ -1,13 +1,15 @@
-# ✨ Sparkle: An Overview
+#  Welcome to ✨ Sparkle ✨
 
-**The language used in the AP Computer Science Exam, now actually a programming language!**
+**The language used in the AP CSP Exam, now actually a programming language!**
+
+## **Programming Guide**
 
 ## ✖️ Variables:
 Varibles can be assigned a value using "<--" OR "<-"
 For example, the following code sets a to 10 and then to 13 (a's value plus 3). 
 ```
 a <- 10
-a <-- 13
+a <-- [1,2,3]
 ```
  Varibles can be assigned to other varibles!
 ```
@@ -47,14 +49,20 @@ OR: Returns TRUE if <i> at least one </i> of the conditions are true <br>
 If Statements can be defined with the keyword IF, and then the expression that must be true. The code that is to be ran when the the condition is met must be wrapred in brackets. If the condition for the IF statement is false, you can write an ELSE statement that will be ran instead
 ```
 a <-- 5
-IF a==5 {1} ELSE {0}
+IF a==5 {
+    RETURN 1
+} ELSE {
+    RETURN 0
+}
 ```
 ## 🔄 For Loops
 For Loops are defined by the keyword REPEAT, followed by the number of times you want it to repeat, the keyword TIMES, and finally the code you want to be repeated
 ```
 a <-- 5
-REPEAT 10 TIMES a <-- a + 1
-a
+REPEAT 10 TIMES {
+     a <-- a + 1
+}
+DISPLAY(a)
 ```
 In the example above, a would now have the value of 15
 ## 🔁 While Loops
@@ -66,8 +74,27 @@ REPEAT UNTIL (a > 30) { a <-- a + 4}
 ```
 In the example above, a would now have the value of 34
 
+## 🔁 Functions
+Functions are defined by the keyword 'PROCEDURE', then the function name and or arguments [surrounded by ()], and then the code you want in the function body [surrounded by {}]
+```
+PROCEDURE SAY_HI(excitement) {
+    REPEAT excitement TIMES {
+        DISPLAY("Hi!")
+    }
+}
+```
+*The DISPLAY() function is an built-in function, meaning it doesn't have to be defined. Other built-in functions are:
+INPUT(): Gets user input
+CLEAR(): Clears the console
+IS_NUM(something): Returns True (1) if something is a number and False (0) otherwise
+IS_STR(something): Returns True (1) if something is a string and False (0) otherwise
+IS_LIST(something): Returns True (1) if something is a list and False (0) otherwise
+LENGTH(list): Returns the length of a list. As per college board guidelines, starts counting at 1
+RUN(filename): Runs a sparkle file at a specific filename. You shouldn't use this directly in your programs
+
+
 ## 📖 Resources
 
- <b>The AP Computer Science Exam Reference Sheet can be found here:  *https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-exam-reference-sheet.pdf*</b>
+ _<b>The AP Computer Science Exam Reference Sheet can be found here:  *https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-exam-reference-sheet.pdf*</b>_
 
-<b> Writen with the help of a tutorial by CodePulse, which can be found here: *https://youtu.be/Eythq9848Fg?si=yDuSPkEzG2y1X1cm*</b>
+_<b> Written with the help of a tutorial by CodePulse, which can be found here: *https://youtu.be/Eythq9848Fg?si=yDuSPkEzG2y1X1cm*</b>_
