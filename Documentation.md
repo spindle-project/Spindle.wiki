@@ -2,6 +2,8 @@
 
 **The language used in the AP CSP Exam, now actually a programming language!**
 
+***
+
 ## **Programming Guide**
 
 ## ✖️ Variables:
@@ -84,13 +86,13 @@ PROCEDURE SAY_HI(excitement) {
 }
 ```
 *The DISPLAY() function is an built-in function, meaning it doesn't have to be defined. Other built-in functions are:
-INPUT(): Gets user input
-CLEAR(): Clears the console
-IS_NUM(something): Returns True (1) if something is a number and False (0) otherwise
-IS_STR(something): Returns True (1) if something is a string and False (0) otherwise
-IS_LIST(something): Returns True (1) if something is a list and False (0) otherwise
-LENGTH(list): Returns the length of a list. As per college board guidelines, starts counting at 1
-RUN(filename): Runs a sparkle file at a specific filename. You shouldn't use this directly in your programs
+INPUT(): Gets user input <br> 
+CLEAR(): Clears the console <br> 
+IS_NUM(something): Returns True (1) if something is a number and False (0) otherwise <br>  
+IS_STR(something): Returns True (1) if something is a string and False (0) otherwise <br> 
+IS_LIST(something): Returns True (1) if something is a list and False (0) otherwise <br> 
+LENGTH(list): Returns the length of a list. As per college board guidelines, starts counting at 1 <br> 
+RUN(filename): Runs a sparkle file at a specific filename. You shouldn't use this directly in your programs <br> 
 
 
 ## 📖 Resources
