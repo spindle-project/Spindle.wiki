@@ -97,6 +97,6 @@ RUN(filename): Runs a sparkle file at a specific filename. You shouldn't use thi
 
 ## 📖 Resources
 
- _<b>The AP Computer Science Exam Reference Sheet can be found here:  *https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-exam-reference-sheet.pdf*</b>_
+ _<b>The AP Computer Science Exam Reference Sheet can be found here:  *https://apcentral.collegeeboard.org/media/pdf/ap-computer-science-principles-exam-reference-sheet.pdf*</b>_
 
 _<b> Written with the help of a tutorial by CodePulse, which can be found here: *https://youtu.be/Eythq9848Fg?si=yDuSPkEzG2y1X1cm*</b>_
